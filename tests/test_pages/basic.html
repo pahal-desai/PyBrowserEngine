@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic Test Page</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        h1 { color: #1a73e8; }
+        h2 { color: #34a853; }
+        p { line-height: 1.6; margin: 16px 0; }
+        a { color: #1a73e8; }
+        .highlight { background-color: #fff3cd; padding: 10px; }
+        .box {
+            background-color: #e3f2fd;
+            border: 2px solid #1a73e8;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        code { background-color: #f1f3f5; font-family: monospace; padding: 2px 6px; }
+        .red { color: red; }
+        .blue { color: blue; }
+    </style>
+</head>
+<body>
+    <h1>Scratch Browser Engine Test</h1>
+    <p>This page tests the rendering capabilities of the <strong>Scratch Browser Engine</strong>.</p>
+    
+    <h2>Text Formatting</h2>
+    <p>This is <strong>bold text</strong> and this is <em>italic text</em>.</p>
+    <p>This is a <a href="http://example.com">link to Example.com</a>.</p>
+    <p>Inline <code>code formatting</code> should use a monospace font.</p>
+    <p>This text is <span class="red">red</span> and this is <span class="blue">blue</span>.</p>
+    
+    <h2>Block Elements</h2>
+    <div class="box">
+        <p>This paragraph is inside a styled div with a blue border and background.</p>
+    </div>
+    
+    <div class="highlight">
+        <p>This is a highlighted section with a yellow background.</p>
+    </div>
+    
+    <h2>Lists</h2>
+    <ul>
+        <li>First unordered item</li>
+        <li>Second unordered item</li>
+        <li>Third unordered item</li>
+    </ul>
+    
+    <ol>
+        <li>First ordered item</li>
+        <li>Second ordered item</li>
+        <li>Third ordered item</li>
+    </ol>
+    
+    <h2>Horizontal Rule</h2>
+    <hr>
+    
+    <h2>Blockquote</h2>
+    <blockquote>
+        <p>This is a blockquote. It should be indented with a left border.</p>
+    </blockquote>
+    
+    <h2>Preformatted Text</h2>
+    <pre>
+def hello():
+    print("Hello, World!")
+    return 42
+    </pre>
+    
+    <h2>Headings</h2>
+    <h3>This is H3</h3>
+    <h4>This is H4</h4>
+    <h5>This is H5</h5>
+    <h6>This is H6</h6>
+    
+    <hr>
+    <p>End of test page. If you can read this, the browser engine is working!</p>
+</body>
+</html>
