@@ -133,9 +133,7 @@ def _fetch_http(url, timeout):
     request = urllib.request.Request(
         url,
         headers={
-            'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) '
-                          'AppleWebKit/537.36 (KHTML, like Gecko) '
-                          'ScratchBrowser/1.0 Safari/537.36',
+            'User-Agent': 'ScratchBrowser/1.0 (Python Browser Engine)',
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
             'Accept-Language': 'en-US,en;q=0.5',
             'Accept-Encoding': 'identity',

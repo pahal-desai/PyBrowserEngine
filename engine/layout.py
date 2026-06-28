@@ -162,13 +162,15 @@ class TextLine:
 class TextFragment:
     """A run of text with uniform styling."""
 
-    def __init__(self, text, styled_node, x=0.0, y=0.0, width=0.0, height=0.0):
+    def __init__(self, text, styled_node, x=0.0, y=0.0, width=0.0, height=0.0, is_replaced=False, box=None):
         self.text = text
         self.styled_node = styled_node
         self.x = x
         self.y = y
         self.width = width
         self.height = height
+        self.is_replaced = is_replaced
+        self.box = box
         self.is_link = False
         self.href = None
 
@@ -261,9 +263,14 @@ class LayoutEngine:
         return root_box
 
     def _build_layout_box(self, styled_node):
-        """Build a layout box tree from a styled node tree."""
+        """Recursively build a layout tree from a styled tree."""
         if styled_node.is_none:
             return None
+
+        # Hardcode hide hidden inputs since CSS parser lacks attribute selectors
+        if hasattr(styled_node.node, 'tag_name') and styled_node.node.tag_name == 'input':
+            if styled_node.node.attributes.get('type') == 'hidden':
+                return None
 
         display = styled_node.display
 
@@ -504,10 +511,44 @@ class LayoutEngine:
         current_x = d.content.x
         line_height = FontMetrics.get_line_height(font_size, line_height_val)
 
-        for text, styled in text_runs:
+        for run_item, styled in text_runs:
+            is_replaced = not isinstance(run_item, str)
+            if is_replaced:
+                text = ""
+                replaced_box = run_item
+            else:
+                text = run_item
+                replaced_box = None
+
             fsize = self._get_font_size(styled) if styled else font_size
             ffamily = styled.get('font-family', 'sans-serif') if styled else 'sans-serif'
             white_space = styled.get('white-space', 'normal') if styled else 'normal'
+
+            if is_replaced:
+                # Handle replaced element
+                node = styled.node
+                w_attr = node.attributes.get('width')
+                h_attr = node.attributes.get('height')
+                
+                # Default sizes if missing
+                if node.tag_name == 'img':
+                    width = float(w_attr) if w_attr and w_attr.isdigit() else 50.0
+                    height = float(h_attr) if h_attr and h_attr.isdigit() else 50.0
+                else: # input
+                    width = float(w_attr) if w_attr and w_attr.isdigit() else 200.0
+                    height = float(h_attr) if h_attr and h_attr.isdigit() else 30.0
+
+                # Check if it fits
+                if current_x + width > d.content.x + available_width and current_line.fragments:
+                    lines.append(current_line)
+                    current_line = TextLine()
+                    current_line.x = d.content.x
+                    current_x = d.content.x
+
+                frag = TextFragment("", styled, current_x, 0, width, height, is_replaced=True, box=replaced_box)
+                current_line.fragments.append(frag)
+                current_x += width
+                continue
 
             if white_space == 'pre':
                 # Preformatted: preserve whitespace and newlines
@@ -581,7 +622,10 @@ class LayoutEngine:
             max_frag_height = fsize
             for frag in line.fragments:
                 fs = self._get_font_size(frag.styled_node) if frag.styled_node else fsize
-                max_frag_height = max(max_frag_height, fs)
+                if getattr(frag, 'is_replaced', False):
+                    max_frag_height = max(max_frag_height, frag.height)
+                else:
+                    max_frag_height = max(max_frag_height, fs)
 
             lh = FontMetrics.get_line_height(max_frag_height, line_height_val)
             line.y = y
@@ -619,6 +663,9 @@ class LayoutEngine:
         if box.box_type == 'text' and box.styled_node:
             text = box.styled_node.node.data
             runs.append((text, box.styled_node))
+        elif box.styled_node and isinstance(box.styled_node.node, Element) and box.styled_node.node.tag_name in ('img', 'input'):
+            # It's a replaced element
+            runs.append((box, box.styled_node))
         else:
             # For inline, block, list-item, anonymous — recurse into children.
             # This is safe because _layout_inline_children is only called on

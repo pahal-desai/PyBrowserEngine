@@ -1,0 +1,660 @@
+  <html> id=
+    <head> id=
+      <meta> id=
+      <meta> id=
+      <link> id=
+      <meta> id=
+      <style> id=
+        "@font-face{font-family:'Google..."
+      <script> id=
+        "(function(){var w=["Google San..."
+      <title> id=
+        "Google..."
+      <script> id=
+        "window._hst=Date.now();..."
+      <script> id=
+        "(function(){var _g={kEI:'ySZBa..."
+      <link> id=
+      <script> id=
+        "(function(){google.kEXPI='0,42..."
+      <script> id=
+      <script> id=
+        "(function(){window.google.erd=..."
+      <link> id=
+      <style> id=
+        "h1,ol,ul,li,button{margin:0;pa..."
+    <body> id=
+      <div> id=ZnpjSd
+      <div> id=
+        <style> id=
+          ".L3eUgb{display:flex;flex-dire..."
+        <style> id=
+          ".bNg8Rb{clip:rect(1px,1px,1px,..."
+        <div> id=ZnpjSd
+        <div> id=
+          <style> id=
+            ".CoM3Df{display:flex;align-ite..."
+          <a> id=
+            "About..."
+          <a> id=
+            "Store..."
+          <div> id=
+            <div> id=
+              <header> id=gb
+                <div> id=
+                  <div> id=
+                    <a> id=
+                      "Gmail..."
+                  <div> id=
+                    <a> id=
+                      "Images..."
+                <div> id=gbwa
+                  <div> id=
+                    <a> id=
+                      <svg> id=
+                        <path> id=
+                        <image> id=
+                <div> id=
+                  <a> id=
+                    <span> id=
+                      "Sign in..."
+        <div> id=
+        <div> id=
+          <div> id=
+            <header> id=
+              <header> id=
+                <style> id=
+                  ".RHL8Vb{height:88px}.RHL8Vb[da..."
+                <style> id=
+                  ".VHYc8b{position:fixed;z-index..."
+                <div> id=
+                  <style> id=
+                    ".iZUKEe svg,.iZUKEe div{forced..."
+                  <style> id=
+                    ".sjBi9c.sjBi9c::after{content:..."
+                  <style> id=
+                    ".iZUKEe{top:15px;left:2px;}.Y2..."
+                  <a> id=
+                    <div> id=
+                      <style> id=
+                        ".uhHOwf{position:relative}.uhH..."
+                      <style> id=
+                        ".BYbUcd{overflow:hidden;}.BYbU..."
+                      <img> id=
+            <div> id=j6sJ2c
+        <div> id=LS8OJ
+          <script> id=
+            "google.c.e("load","ddl","1");..."
+          <style> id=
+            ".LS8OJ{display:flex;flex-direc..."
+          <div> id=
+            <style> id=
+              ".kKvsb{max-height:230px;positi..."
+            <div> id=
+            <a> id=
+              <style> id=
+                ".lnXdpd{max-height:100%;max-wi..."
+              <picture> id=
+                <img> id=hplogo
+            <div> id=
+              <style> id=
+                ".IzOpfd{position:absolute;left..."
+              <div> id=
+                <div> id=
+                  <div> id=
+                    <div> id=
+                    <span> id=
+                      <svg> id=
+                        <path> id=
+                <div> id=_ySZBapy-CqSVseMP9LPaqQw_1
+          <div> id=
+            <style> id=
+              ".DYz2A{display:flex;flex-direc..."
+            <span> id=
+              "What's on your mind?..."
+        <div> id=
+          <style> id=
+            ".KEY6ib{padding:20px}.KEY6ib{p..."
+          <dialog> id=spch-dlg
+            <div> id=spch
+          <form> id=
+            <div> id=
+              <div> id=
+                <style> id=
+                  ".A8SBwf{margin:0 auto;max-widt..."
+                <div> id=
+                  <div> id=
+                    <style> id=
+                      ".FcQxmf{display:flex;align-ite..."
+                    <button> id=
+                      <div> id=
+                        <img> id=
+                        <div> id=
+                        <div> id=
+                          <style> id=
+                            ".O35uA{width:28px;height:28px}..."
+                          <svg> id=
+                            <g> id=
+                              <path> id=
+                        <div> id=
+                          <span> id=
+                            <svg> id=
+                              <path> id=
+                      <span> id=
+                  <div> id=
+                    <div> id=
+                      <div> id=
+                        <button> id=
+                          <span> id=
+                            <svg> id=
+                              <path> id=
+                        <div> id=
+                          <ul> id=
+                            <li> id=
+                              <button> id=
+                                <span> id=
+                                  <svg> id=
+                                    <path> id=
+                                <span> id=
+                                  "Upload image..."
+                                <span> id=
+                                  <svg> id=
+                                    <path> id=
+                            <li> id=
+                              <button> id=
+                                <span> id=
+                                  <svg> id=
+                                    <path> id=
+                                <span> id=
+                                  "Upload file..."
+                                <span> id=
+                                  <svg> id=
+                                    <path> id=
+                            <div> id=
+                            <div> id=
+                              "Tools..."
+                            <li> id=
+                              <ul> id=
+                                <li> id=
+                                  <button> id=
+                                    <span> id=
+                                      <style> id=
+                                        ".aAXUB{display:flex;align-item..."
+                                      "🍌..."
+                                    <span> id=
+                                      "Create images..."
+                                    <span> id=
+                                      <svg> id=
+                                        <path> id=
+                          <input> id=
+                          <input> id=
+                    <div> id=
+                      <style> id=
+                        ".gLFyf,.YacQv,.jOAti{font:16px..."
+                      <div> id=
+                      <textarea> id=APjFqb
+                    <div> id=
+                      <style> id=
+                        ".dRYYxd{display:flex;flex:0 0 ..."
+                      <style> id=
+                        ".BKRPef{background:transparent..."
+                      <div> id=
+                        <div> id=
+                          <span> id=
+                            <svg> id=
+                              <path> id=
+                      <div> id=
+                        <style> id=
+                          ".fzj3ad{flex:1 0 auto;display:..."
+                        <div> id=
+                          <svg> id=
+                            <path> id=
+                        <style> id=
+                          ".etxtjc{flex:1 0 auto;display:..."
+                        <div> id=
+                          <svg> id=
+                            <path> id=
+                      <button> id=
+                        <style> id=
+                          ".plR5qb.PHjFye .bvUkz{transiti..."
+                        <div> id=
+                          <div> id=
+                            <div> id=
+                              <div> id=
+                                <div> id=
+                                  <div> id=
+                              <div> id=
+                                <div> id=
+                                  <div> id=
+                        <div> id=
+                        <div> id=
+                          <span> id=
+                            <svg> id=
+                              <g> id=
+                                <rect> id=
+                              <g> id=
+                                <g> id=
+                                  <path> id=
+                                  <path> id=
+                          <span> id=
+                            "AI Mode..."
+                          <span> id=
+                            <svg> id=
+                              <path> id=
+                      <button> id=
+                        <span> id=
+                          <svg> id=
+                            <path> id=
+                  <div> id=
+                    <style> id=
+                      ".MGe1Ac{display:flex;justify-c..."
+                    <div> id=
+                      <div> id=
+                      <button> id=
+                        <style> id=
+                          ".DBqRk{display:flex;align-self..."
+                        <span> id=
+                          "🍌..."
+                        <span> id=sb-tool-label-4
+                          "Create..."
+                        <span> id=
+                          <svg> id=
+                            <path> id=
+                        <span> id=sb-accessible-label-4
+                          "Remove Create Images..."
+                    <div> id=
+                  <div> id=
+                <div> id=
+                  <div> id=
+                    <div> id=
+                      <div> id=
+                        <div> id=
+                          <div> id=
+                      <div> id=
+                        <div> id=
+                          <div> id=
+                <div> id=
+                  <style> id=
+                    ".UUbT9{position:absolute;text-..."
+                  <div> id=
+                    <div> id=_ySZBapy-CqSVseMP9LPaqQw_3
+                      <style> id=
+                        ".z8gr9e{color:var(--bbQxAb)}..."
+                      <style> id=
+                        ".i1eWpb .GTERze{display:none}...."
+                      <div> id=_ySZBapy-CqSVseMP9LPaqQw_5
+                  <div> id=
+                    <div> id=_ySZBapy-CqSVseMP9LPaqQw_7
+                  <div> id=
+                  <div> id=
+                    <div> id=
+                    <div> id=Alh6id
+                      <div> id=
+                      <div> id=
+                    <style> id=
+                      "#shJ2Vb{display:none}.OBMEnb{p..."
+                    <div> id=shJ2Vb
+                      <ul> id=
+                    <style> id=
+                      "#ynRric{display:none}.ynRric{l..."
+                    <div> id=ynRric
+                    <style> id=
+                      ".sbct{display:flex;flex-direct..."
+                    <style> id=
+                      ".x6vvNd{width:20px;height:20px..."
+                    <li> id=YMXe
+                      <div> id=
+                        <div> id=
+                          <div> id=
+                            <div> id=
+                              <img> id=
+                            <div> id=
+                              <img> id=
+                              <img> id=
+                          <svg> id=
+                        <div> id=
+                          <div> id=
+                            <div> id=
+                              <span> id=
+                            <div> id=
+                              <div> id=
+                              <span> id=
+                            <div> id=
+                              <span> id=
+                          <style> id=
+                            ".MagqMc .ZFiwCf{background-col..."
+                          <div> id=
+                            <style> id=
+                              ".U48fD{-webkit-tap-highlight-c..."
+                            <style> id=
+                              ".ZFiwCf{display:flex;align-ite..."
+                            <hr> id=
+                            <div> id=
+                              <span> id=
+                                "See more..."
+                              <span> id=
+                                <svg> id=
+                                  <path> id=
+                        <div> id=
+                          <style> id=
+                            ".JCHpcb:hover,.LvqzR .JCHpcb{c..."
+                          <div> id=
+                            "Delete..."
+                    <style> id=
+                      "#d6ItKb{display:none}.AB2Fdd{d..."
+                    <li> id=d6ItKb
+                      <div> id=
+                        <div> id=fU0xAb
+                          <div> id=
+                            <style> id=
+                              ".ZDHp{position:relative;margin..."
+                            <div> id=
+                              <div> id=
+                              <div> id=
+                              <div> id=
+                              <div> id=
+                            <div> id=
+                              <span> id=
+                                <svg> id=
+                                  <path> id=
+                            <div> id=
+                          <span> id=
+                          <div> id=
+                            <div> id=
+                              <img> id=
+                            <div> id=
+                              <img> id=
+                              <img> id=
+                    <style> id=
+                      "#mitGyb{display:none}.s2Wjec{d..."
+                    <li> id=mitGyb
+                      <div> id=
+                        <div> id=
+                        <div> id=
+                          <div> id=
+                            <div> id=
+                              <span> id=
+                            <div> id=
+                              <span> id=
+                        <div> id=
+                          <div> id=
+                            "Delete..."
+                    <div> id=fU0xAb
+                      <div> id=
+                        <div> id=
+                          <div> id=
+                          <div> id=
+                          <div> id=
+                          <div> id=
+                        <div> id=
+                          <span> id=
+                            <svg> id=
+                              <path> id=
+                        <div> id=
+                      <span> id=
+                      <div> id=
+                        <div> id=
+                          <img> id=
+                        <div> id=
+                          <img> id=
+                          <img> id=
+                    <style> id=
+                      "#TN4rFf{display:none}.IDVnvc{d..."
+                    <li> id=TN4rFf
+                      <div> id=
+                        <div> id=
+                          <div> id=
+                        <div> id=
+                          <div> id=
+                            <div> id=
+                              <span> id=
+                            <div> id=
+                              <span> id=
+                    <div> id=
+                      <style> id=
+                        ".T14B5e{height:70px}.T14B5e in..."
+                      <center> id=
+                        <input> id=
+                        <input> id=
+                  <div> id=
+                    <style> id=
+                      ".WzNHm{font-size:11px;margin-t..."
+                    <div> id=
+                      <div> id=
+                        "Report inappropriate predictio..."
+                <div> id=
+                  <center> id=
+                    <input> id=
+                    <input> id=
+                <div> id=
+                <g-snackbar> id=
+                  <div> id=
+                    <div> id=
+                      <div> id=
+                        <div> id=
+                          <span> id=
+                            <style> id=
+                              ".tzTHEb{display:flex;flex-dire..."
+                            <span> id=
+                              <span> id=
+                              <div> id=
+                                <div> id=
+                                  <span> id=
+                                    <svg> id=
+                                      <path> id=
+              <script> id=
+                "(function(){
+var a=this||self;..."
+            <div> id=tophf
+              <input> id=
+              <input> id=
+              <input> id=
+              <input> id=
+        <div> id=
+          <style> id=
+            ".I5vV9{text-align:center}..."
+          <div> id=
+            <div> id=_ySZBapy-CqSVseMP9LPaqQw_9
+            <script> id=
+              "(function(){function d(a,b){if..."
+          <div> id=
+            <div> id=_ySZBapy-CqSVseMP9LPaqQw_10
+          <div> id=gws-output-pages-elements-homepage_additional_languages__als
+            <style> id=
+              "#gws-output-pages-elements-hom..."
+            <div> id=SIvCob
+              "Google offered in:..."
+              <a> id=
+                "हिन्दी..."
+              <a> id=
+                "বাংলা..."
+              <a> id=
+                "తెలుగు..."
+              <a> id=
+                "मराठी..."
+              <a> id=
+                "தமிழ்..."
+              <a> id=
+                "ગુજરાતી..."
+              <a> id=
+                "ಕನ್ನಡ..."
+              <a> id=
+                "മലയാളം..."
+              <a> id=
+                "ਪੰਜਾਬੀ..."
+        <div> id=
+          <style> id=
+            ".ceE3R{opacity:0.06;pointer-ev..."
+        <div> id=
+          <div> id=
+            <style> id=
+              ".c93Gbe{background:#f3f5f6;opa..."
+            <div> id=
+              "India..."
+            <div> id=
+              <div> id=
+                <a> id=
+                  "Advertising..."
+                <a> id=
+                  "Business..."
+                <a> id=
+                  "How Search works..."
+              <div> id=
+                <a> id=
+                  "Privacy..."
+                <a> id=
+                  "Terms..."
+                <span> id=
+                  <style> id=
+                    ".ayzqOc:hover{text-decoration:..."
+                  <span> id=
+                    <style> id=
+                      ".EfFKwc{background-color:var(-..."
+                    <g-popup> id=
+                      <div> id=
+                        <div> id=
+                          "Settings..."
+                      <div> id=
+                        <g-menu> id=
+                          <g-menu-item> id=
+                            <div> id=
+                              <a> id=
+                                "Search settings..."
+                          <g-menu-item> id=
+                            <div> id=
+                              <a> id=
+                                "Advanced search..."
+                          <g-menu-item> id=
+                            <div> id=
+                              <a> id=
+                                "Your data in Search..."
+                          <g-menu-item> id=
+                            <div> id=
+                              <a> id=
+                                "Search history..."
+                          <g-menu-item> id=
+                            <div> id=
+                              <a> id=
+                                "Search help..."
+                          <g-menu-item> id=
+                            <div> id=
+                              <span> id=
+                                "Send feedback..."
+                          <g-menu-item> id=
+                          <g-menu-item> id=
+                            <div> id=
+                              <div> id=YUIDDb
+                                <style> id=
+                                  ".tFYjZe{align-items:center;dis..."
+                                <div> id=
+                                  "Dark theme: Off..."
+                                  <div> id=
+                                    <span> id=
+                                      <svg> id=
+                                        <rect> id=
+                                        <path> id=
+            <div> id=
+      <div> id=
+        <style> id=
+          ".LSCOAf{height:0;overflow:hidd..."
+        <div> id=lb
+          <style> id=
+            ".Qe0THe{z-index:1101;position:..."
+        <span> id=
+          <span> id=
+        <script> id=
+          ";this.gbar_={CONFIG:[[[0,"www...."
+        <div> id=
+          <div> id=
+            "Google apps..."
+          <script> id=
+          <link> id=ogb_ss
+          <script> id=
+            "const linkEl = document.getEle..."
+        <div> id=
+      <textarea> id=
+      <script> id=
+        "(function(){var pd=-1;var pi=0..."
+      <div> id=
+      <div> id=
+      <div> id=
+      <div> id=shdg
+        <div> id=
+          <div> id=
+            <h1> id=
+              "Share..."
+            <button> id=
+              <span> id=
+                <svg> id=
+                  <path> id=
+          <div> id=
+          <div> id=
+            <div> id=
+              <div> id=
+                <span> id=
+                <button> id=
+                  <span> id=
+                    <svg> id=
+                      <path> id=
+                    <span> id=
+                      "Copy link..."
+                  <span> id=
+                    <svg> id=
+                      <path> id=
+                    <span> id=
+                      "Copy link..."
+                  <span> id=
+                    <svg> id=
+                      <path> id=
+                    <span> id=
+                      "Link copied..."
+              <div> id=
+            <div> id=
+              <div> id=
+                <button> id=
+                  <svg> id=
+                    <defs> id=
+                      <clippath> id=
+                        <path> id=
+                    <g> id=
+                      <g> id=
+                        <g> id=
+                          <g> id=
+                            <path> id=
+                          <g> id=
+                            <path> id=
+                <span> id=
+                  "Facebook..."
+              <div> id=
+                <button> id=
+                  <svg> id=
+                    <rect> id=
+                    <g> id=
+                      <g> id=
+                        <path> id=
+                        <path> id=
+                        <path> id=
+                        <path> id=
+                        <polygon> id=
+                <span> id=
+                  "Gmail..."
+              <div> id=
+                <button> id=
+                  <svg> id=
+                    <path> id=
+                <span> id=
+                  "X..."
+              <div> id=
+                <button> id=
+                  <svg> id=
+                    <path> id=
+                <span> id=
+                  "Reddit..."
+              <div> id=
+                <button> id=
+                  <svg> id=
+                    <path> id=
+                <span> id=
+                  "WhatsApp..."
+      <script> id=
+        "(function(){var pmc='{\x22abd\..."

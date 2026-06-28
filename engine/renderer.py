@@ -23,6 +23,7 @@ class Renderer:
     def __init__(self, canvas):
         self.canvas = canvas
         self._font_cache = {}
+        self._image_cache = {}
 
     def render(self, commands, scroll_y=0, viewport_height=600):
         """
@@ -44,6 +45,8 @@ class Renderer:
                 self._draw_line(cmd, scroll_y, viewport_height)
             elif isinstance(cmd, DrawBorder):
                 self._draw_border(cmd, scroll_y, viewport_height)
+            elif isinstance(cmd, DrawImage):
+                self._draw_image(cmd, scroll_y, viewport_height)
 
     def _is_visible(self, y, height, scroll_y, viewport_height):
         """Check if an element is within the visible viewport."""
@@ -141,6 +144,54 @@ class Renderer:
 
         self._draw_rect(DrawRect(cmd.x, cmd.y, cmd.width, cmd.height, cmd.color),
                         scroll_y, viewport_height)
+
+    def _draw_image(self, cmd, scroll_y, viewport_height):
+        """Draw an image with a fallback for unsupported formats."""
+        if not self._is_visible(cmd.y, cmd.height, scroll_y, viewport_height):
+            return
+
+        x = cmd.x
+        y = cmd.y - scroll_y
+        w = cmd.width
+        h = cmd.height
+
+        from engine.networking import fetch
+
+        def draw_fallback():
+            # Draw placeholder [IMG] box
+            try:
+                self.canvas.create_rectangle(x, y, x + w, y + h, outline='#cccccc', fill='#f8f9fa')
+                self.canvas.create_text(x + w/2, y + h/2, text='[IMG]', fill='#999999', justify='center')
+            except tk.TclError:
+                pass
+
+        try:
+            # Check cache
+            if cmd.src in self._image_cache:
+                photo = self._image_cache[cmd.src]
+                if photo is not None:
+                    self.canvas.create_image(x, y, image=photo, anchor='nw')
+                else:
+                    draw_fallback()
+                return
+
+            # Fetch image synchronously
+            resp = fetch(cmd.src, timeout=3)
+            if resp.ok and resp.body:
+                try:
+                    photo = tk.PhotoImage(data=resp.body)
+                    self._image_cache[cmd.src] = photo
+                    self.canvas.create_image(x, y, image=photo, anchor='nw')
+                except tk.TclError:
+                    # Unsupported format (e.g., JPEG, SVG, WebP)
+                    self._image_cache[cmd.src] = None
+                    draw_fallback()
+            else:
+                self._image_cache[cmd.src] = None
+                draw_fallback()
+        except Exception:
+            self._image_cache[cmd.src] = None
+            draw_fallback()
 
     def _get_font(self, size, family='sans-serif', bold=False, italic=False):
         """Get or create a tkinter font. Caches results."""

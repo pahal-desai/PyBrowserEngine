@@ -1,0 +1,129 @@
+  <html> id=
+    <head> id=
+      <meta> id=
+      <meta> id=
+      <title> id=
+        "Google..."
+      <script> id=
+        "(function(){var _g={kEI:'VidBa..."
+      <script> id=
+        ";this.gbar_={CONFIG:[[[0,"www...."
+      <style> id=
+        ".gb_Fb{font:13px/27px Roboto,A..."
+      <script> id=
+        "(function(){window.google.erd=..."
+    <body> id=
+      <script> id=
+        "(function(){var src='/images/n..."
+      <div> id=
+        <div> id=gb
+          <div> id=
+            <div> id=
+              <div> id=
+                <div> id=
+                  <a> id=
+                    "Gmail..."
+                <div> id=
+                  <a> id=
+                    "Images..."
+            <div> id=
+              <div> id=
+                <div> id=gbwa
+                  <div> id=
+                    <a> id=
+                      <svg> id=
+                        <path> id=
+                        <image> id=
+              <a> id=
+                <span> id=
+                  "Sign in..."
+      <center> id=
+        <br> id=lgpd
+        <div> id=
+          <img> id=hplogo
+          <br> id=
+          <br> id=
+        <form> id=
+          <table> id=
+            <tr> id=
+              <td> id=
+              <td> id=
+                <input> id=
+                <input> id=
+                <input> id=
+                <input> id=
+                <input> id=
+                <div> id=
+                  <input> id=
+                <br> id=
+                <span> id=
+                  <span> id=
+                    <input> id=
+                <span> id=
+                  <span> id=
+                    <input> id=tsuid_VidBaoXjCdvTkPIP-PPO6Ak_1
+                    <script> id=
+                      "(function(){var id='tsuid_VidB..."
+                    <input> id=
+              <td> id=
+                <a> id=
+                  "Advanced search..."
+          <input> id=gbv
+          <script> id=
+            "(function(){var a,b="1";if(doc..."
+        <div> id=
+          <br> id=
+          <div> id=gws-output-pages-elements-homepage_additional_languages__als
+            <style> id=
+              "#gws-output-pages-elements-hom..."
+            <div> id=SIvCob
+              "Google offered in:..."
+              <a> id=
+                "हिन्दी..."
+              <a> id=
+                "বাংলা..."
+              <a> id=
+                "తెలుగు..."
+              <a> id=
+                "मराठी..."
+              <a> id=
+                "தமிழ்..."
+              <a> id=
+                "ગુજરાતી..."
+              <a> id=
+                "ಕನ್ನಡ..."
+              <a> id=
+                "മലയാളം..."
+              <a> id=
+                "ਪੰਜਾਬੀ..."
+        <span> id=footer
+          <div> id=
+            <div> id=WqQANb
+              <a> id=
+                "Advertising..."
+              <a> id=
+                "Business Solutions..."
+              <a> id=
+                "About Google..."
+              <a> id=
+                "Google.co.in..."
+          <p> id=
+            "© 2026 -..."
+            <a> id=
+              "Privacy..."
+            "-..."
+            <a> id=
+              "Terms..."
+      <script> id=
+        "this.gbar_=this.gbar_||{};(fun..."
+      <div> id=
+        <div> id=
+          <div> id=
+            "Google apps..."
+      <script> id=
+        "this.gbar_=this.gbar_||{};(fun..."
+      <script> id=
+        "(function(){window.google.cdo=..."
+      <link> id=
+      <script> id=
+        "(function(){var u='/xjs/_/js/k..."

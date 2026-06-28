@@ -247,7 +247,7 @@ class Painter:
         """Paint text lines within a box."""
         for line in box.text_lines:
             for frag in line.fragments:
-                if not frag.text or frag.text.isspace():
+                if not getattr(frag, 'is_replaced', False) and (not frag.text or frag.text.isspace()):
                     continue
 
                 styled = frag.styled_node
@@ -255,27 +255,64 @@ class Painter:
                     continue
 
                 font_size = self._get_font_size(styled)
-                color = styled.get_color('color', '#000000')
-                font_family = styled.get('font-family', 'sans-serif')
-                font_weight = styled.get('font-weight', 'normal')
-                font_style = styled.get('font-style', 'normal')
-                text_decoration = styled.get('text-decoration', 'none')
+                
+                if getattr(frag, 'is_replaced', False):
+                    node = styled.node
+                    if node.tag_name == 'img':
+                        src = node.attributes.get('src', '')
+                        if src:
+                            self.commands.append(DrawImage(frag.x, frag.y, frag.width, frag.height, src))
+                    elif node.tag_name == 'input':
+                        # Draw input box background
+                        self.commands.append(DrawRect(frag.x, frag.y, frag.width, frag.height, '#ffffff'))
+                        # Draw border
+                        self.commands.append(DrawBorder(frag.x, frag.y, frag.width, frag.height, 'top', 1.0, '#cccccc'))
+                        self.commands.append(DrawBorder(frag.x, frag.y, frag.width, frag.height, 'left', 1.0, '#cccccc'))
+                        self.commands.append(DrawBorder(frag.x, frag.y, frag.width, frag.height, 'bottom', 1.0, '#cccccc'))
+                        self.commands.append(DrawBorder(frag.x, frag.y, frag.width, frag.height, 'right', 1.0, '#cccccc'))
+                        
+                        # Draw text/placeholder
+                        val = node.attributes.get('value', '')
+                        if not val:
+                            val = node.attributes.get('placeholder', '')
+                            text_color = '#888888'
+                        else:
+                            text_color = '#000000'
+                            
+                        if val:
+                            font_family = styled.get('font-family', 'sans-serif')
+                            self.commands.append(DrawText(
+                                frag.x + 5, frag.y + (frag.height - font_size) / 2,
+                                val, text_color, font_size, font_family
+                            ))
+                else:
+                    color = styled.get_color('color', '#000000')
+                    font_family = styled.get('font-family', 'sans-serif')
+                    font_weight = styled.get('font-weight', 'normal')
+                    font_style = styled.get('font-style', 'normal')
+                    text_decoration = styled.get('text-decoration', 'none')
 
-                bold = font_weight in ('bold', '700', '800', '900')
-                italic = font_style == 'italic'
-                underline = 'underline' in text_decoration if text_decoration else False
-                strikethrough = 'line-through' in text_decoration if text_decoration else False
+                    bold = font_weight in ('bold', '700', '800', '900')
+                    italic = font_style == 'italic'
+                    underline = 'underline' in text_decoration if text_decoration else False
+                    strikethrough = 'line-through' in text_decoration if text_decoration else False
 
-                self.commands.append(DrawText(
-                    frag.x, frag.y, frag.text, color, font_size,
-                    font_family, bold, italic, underline, strikethrough
-                ))
+                    self.commands.append(DrawText(
+                        frag.x, frag.y, frag.text, color, font_size,
+                        font_family, bold, italic, underline, strikethrough
+                    ))
 
-                # Register clickable region for links
+                # Register clickable region for links (and inputs)
                 if frag.is_link and frag.href:
                     self.clickable_regions.append(ClickableRegion(
-                        frag.x, frag.y, frag.width, font_size,
+                        frag.x, frag.y, frag.width, max(font_size, frag.height),
                         frag.href
+                    ))
+                elif getattr(frag, 'is_replaced', False) and styled.node.tag_name == 'input':
+                    # Allow clicking inputs (even though we don't have interactive forms yet)
+                    self.clickable_regions.append(ClickableRegion(
+                        frag.x, frag.y, frag.width, frag.height,
+                        None, cursor='text'
                     ))
 
     def _paint_hr(self, box):
